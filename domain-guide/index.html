@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>How to Connect Your Domain — Orange Agency</title>
+  <meta name="description" content="Step-by-step guide to buying a domain at Namecheap and pointing it at your new website hosted on GitHub Pages.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; background: #fafaf9; color: #1c1917; line-height: 1.7; }
+    img { max-width: 100%; height: auto; }
+    .page-wrap { max-width: 760px; margin: 0 auto; }
+
+    .top-bar {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      padding: 22px 32px;
+      text-align: center;
+    }
+    .top-bar h1 { color: #fff; font-size: 22px; font-weight: 800; }
+    .top-bar p { color: rgba(255,255,255,0.85); font-size: 14px; margin-top: 4px; }
+
+    .card { background: #fff; border-radius: 16px; margin: 28px 20px; padding: 44px 48px; box-shadow: 0 2px 16px rgba(0,0,0,0.06); }
+
+    .intro-box {
+      background: #fff7ed;
+      border-left: 5px solid #f97316;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+    .intro-box p { font-size: 15px; color: #9a3412; margin: 0; }
+    .intro-box strong { font-size: 16px; }
+
+    .note-box {
+      background: #f0f9ff;
+      border-left: 5px solid #0ea5e9;
+      border-radius: 0 12px 12px 0;
+      padding: 18px 22px;
+      margin: 0 0 28px;
+      font-size: 14px;
+    }
+    .note-box strong { color: #0c4a6e; display: block; margin-bottom: 6px; }
+    .note-box p { color: #0c4a6e; margin: 0; }
+
+    .what-you-need {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+    }
+    .what-you-need h3 { font-size: 15px; color: #166534; margin-bottom: 10px; font-weight: 700; }
+    .what-you-need ul { list-style: none; padding: 0; }
+    .what-you-need ul li { font-size: 14px; color: #15803d; padding: 4px 0; padding-left: 22px; position: relative; }
+    .what-you-need ul li::before { content: "✔"; position: absolute; left: 0; }
+
+    h2 { font-size: 22px; color: #0c0a09; margin: 40px 0 18px; padding-bottom: 10px; border-bottom: 2px solid #f5f5f4; scroll-margin-top: 80px; }
+    h2:first-of-type { margin-top: 0; }
+    h3 { font-size: 16px; color: #1c1917; margin: 24px 0 10px; }
+
+    p { font-size: 15px; color: #44403c; margin-bottom: 12px; }
+
+    .time-est {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #fff7ed; color: #c2410c;
+      border: 1px solid #fed7aa; border-radius: 20px;
+      padding: 6px 14px; font-size: 13px; font-weight: 600;
+      margin-bottom: 28px;
+    }
+
+    .step-card {
+      background: #fafaf9;
+      border: 1px solid #e7e5e4;
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 28px;
+    }
+    .step-header { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+    .step-num {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 800; font-size: 18px;
+      flex-shrink: 0;
+    }
+    .step-header h3 { margin: 0; font-size: 18px; color: #0c0a09; }
+
+    .click-box {
+      background: #fff;
+      border: 1px solid #d6d3d1;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 14px 0;
+    }
+    .click-box p { margin-bottom: 6px; font-size: 14px; color: #44403c; }
+    .click-box p:last-child { margin-bottom: 0; }
+    .click { color: #0369a1; font-weight: 600; }
+    .menu-path { background: #f1f5f9; border-radius: 6px; padding: 2px 8px; font-size: 13px; color: #1e293b; font-family: 'Courier New', monospace; }
+
+    /* SCREENSHOT MOCK — labeled as "Example UI" so customers know it's a guide illustration */
+    .shot {
+      background: #fff;
+      border: 1px solid #d6d3d1;
+      border-radius: 10px;
+      margin: 16px 0;
+      overflow: hidden;
+    }
+    .shot-header {
+      background: #f5f5f4;
+      border-bottom: 1px solid #e7e5e4;
+      padding: 8px 12px;
+      display: flex; align-items: center; gap: 8px;
+      font-size: 12px; color: #57534e; font-family: 'Courier New', monospace;
+    }
+    .shot-header .dots { display: inline-flex; gap: 5px; }
+    .shot-header .dot { width: 10px; height: 10px; border-radius: 50%; background: #d6d3d1; }
+    .shot-header .dot.r { background: #ef4444; }
+    .shot-header .dot.y { background: #f59e0b; }
+    .shot-header .dot.g { background: #22c55e; }
+    .shot-url { flex: 1; text-align: center; color: #1e293b; }
+    .shot-body { padding: 18px 20px; background: #fff; }
+    .shot-body svg { display: block; width: 100%; height: auto; }
+    .shot-body img { display: block; width: 100%; height: auto; max-width: 100%; border-radius: 4px; }
+    .shot-caption {
+      background: #fffbeb; border-top: 1px solid #fde68a;
+      padding: 8px 14px;
+      font-size: 12px; color: #92400e;
+      text-align: center;
+    }
+    .shot-caption strong { color: #78350f; }
+
+    .dns-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+    .dns-table th {
+      background: #fafaf9; padding: 10px 16px; text-align: left;
+      border: 1px solid #e7e5e4; font-size: 12px; color: #78716c;
+      text-transform: uppercase; letter-spacing: .05em; font-weight: 600;
+    }
+    .dns-table td { padding: 10px 16px; border: 1px solid #e7e5e4; color: #374151; font-size: 14px; }
+    .dns-table tr:nth-child(even) td { background: #fafaf9; }
+    .dns-table code { background: #f5f5f4; padding: 2px 6px; border-radius: 4px; font-size: 13px; color: #1c1917; }
+
+    .plain-english {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    .plain-english strong { font-size: 13px; color: #1e40af; display: block; margin-bottom: 4px; }
+    .plain-english p { font-size: 14px; color: #1e3a8a; margin: 0; }
+
+    .warn-box {
+      background: #fef3c7; border: 1px solid #fde68a;
+      border-radius: 10px; padding: 16px 20px;
+      margin: 16px 0; font-size: 14px; color: #92400e;
+    }
+    .warn-box strong { display: block; margin-bottom: 3px; font-size: 14px; }
+    .warn-box p { color: #92400e; margin-bottom: 4px; }
+    .warn-box p:last-child { margin-bottom: 0; }
+
+    .ok-box {
+      background: #f0fdf4; border: 1px solid #bbf7d0;
+      border-radius: 10px; padding: 16px 20px;
+      margin: 16px 0; font-size: 14px; color: #166534;
+    }
+    .ok-box strong { display: block; margin-bottom: 3px; }
+    .ok-box p { color: #166534; margin-bottom: 4px; }
+    .ok-box p:last-child { margin-bottom: 0; }
+
+    .ts-item {
+      border-bottom: 1px solid #f5f5f4;
+      padding: 16px 0;
+    }
+    .ts-item:last-child { border-bottom: none; }
+    .ts-item h4 { font-size: 15px; color: #0c0a09; margin-bottom: 4px; }
+    .ts-item p { font-size: 14px; color: #57534e; margin-bottom: 4px; }
+    .ts-item p:last-child { margin-bottom: 0; }
+
+    .contact-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 32px;
+      text-align: center;
+    }
+    .contact-box h3 { font-size: 17px; color: #9a3412; margin-bottom: 8px; }
+    .contact-box p { font-size: 14px; color: #c2410c; margin-bottom: 4px; }
+    .contact-box .email-link {
+      font-size: 16px; font-weight: 700; color: #ea580c;
+      text-decoration: none;
+    }
+    .contact-box .email-link:hover { text-decoration: underline; }
+
+    .toc {
+      background: #f5f5f4;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+    .toc h3 { font-size: 14px; color: #57534e; margin-bottom: 12px; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
+    .toc ol { padding-left: 24px; }
+    .toc li { font-size: 14px; color: #1c1917; padding: 4px 0; }
+    .toc a { color: #ea580c; text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+
+    .footer { text-align: center; padding: 28px 24px; font-size: 13px; color: #a8a29e; }
+    .footer a { color: #f97316; text-decoration: none; }
+
+    @media (max-width: 600px) {
+      .card { padding: 24px 20px; margin: 16px 12px; }
+      .step-card { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="top-bar">
+    <h1>🌐 How to Connect Your Domain</h1>
+    <p>Step-by-step guide for beginners — no technical experience needed</p>
+  </div>
+
+  <div class="card">
+
+    <div class="intro-box">
+      <p><strong>This guide walks you through connecting your own domain name</strong> (like <em>yourbusiness.com</em>) to your new website. We'll do this together, one click at a time. Don't worry — you don't need to know anything technical to follow along.</p>
+    </div>
+
+    <div class="note-box">
+      <strong>📝 A small note on URLs</strong>
+      <p>If you were told to look for your preview at <code>12807889183.github.io/localbiz-previews/&lt;your-slug&gt;/</code>, the actual URL uses <code>12807889163</code> (off by one — old typo we haven't fixed yet). Either works in the browser; the longer one is what you'll see in links we send. Your customer handoff email has the correct link.</p>
+    </div>
+
+    <div class="time-est">⏱️ Total time: about 15–25 minutes &nbsp;|&nbsp; 💰 First-year cost: often $6–9 for a <code>.com</code> (ICANN registration + WhoisGuard included); renewal is ~$13/year</div>
+
+    <!-- TABLE OF CONTENTS -->
+    <div class="toc">
+      <h3>On this page</h3>
+      <ol>
+        <li><a href="#s1">Create a Namecheap account &amp; buy your domain</a></li>
+        <li><a href="#s2">Find your domain in Namecheap</a></li>
+        <li><a href="#s3">Add the four DNS records (apex)</a></li>
+        <li><a href="#s4">Add the CNAME record (www)</a></li>
+        <li><a href="#s5">Tell us you're ready — get added to the GitHub repo</a></li>
+        <li><a href="#s6">Add your custom domain in GitHub Pages settings</a></li>
+        <li><a href="#s7">Enable HTTPS</a></li>
+        <li><a href="#s8">Troubleshooting</a></li>
+      </ol>
+    </div>
+
+    <!-- ================================================
+    STEP 1: BUY A DOMAIN AT NAMECHEAP
+    ================================================ -->
+    <h2 id="s1">Step 1 — Create a Namecheap Account &amp; Buy Your Domain</h2>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Already have a domain?</h3>
+      </div>
+      <p>If you already own a domain (anywhere — GoDaddy, Cloudflare, Google Domains), you can skip to <strong>Step 3</strong>. The DNS records work the same way on every registrar. If you don't have one yet, keep reading.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <h3>Go to Namecheap and search for your domain</h3>
+      </div>
+      <p>Open your web browser and go to <strong>namecheap.com</strong>. You'll see a search bar in the middle of the homepage. Type the domain you want — for example, <strong>yourbusiness.com</strong> — and press <span class="click">Enter</span>.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">namecheap.com</span>
+        </div>
+        <div class="shot-body">
+          <img src="images/01-namecheap-home.png" alt="Namecheap homepage with the orange logo and the search bar centered on the page. The 'Register' button is highlighted, with 'Transfer' beside it." loading="lazy">
+        </div>
+        <div class="shot-caption"><strong>Real screenshot</strong> — Namecheap homepage. The search bar is centered. Type your domain and click the orange "Search" button. First-year <code>.com</code> discounts are shown below the search bar — renewal is what counts.</div>
+      </div>
+
+      <p>If the domain is available, Namecheap will show the price and offer an <span class="click">Add to Cart</span> button. If it's taken, you'll see suggestions for similar names.</p>
+
+      <div class="warn-box">
+        <strong>💰 Watch the renewal price, not just the first year</strong>
+        <p>Many registrars advertise a low first-year price (sometimes $1–3) that jumps to $15–25 on renewal. Current Namecheap pricing for a <code>.com</code>: $6.79/yr first year (NEWCOM679 promo), renewal ~$13.98/yr. Read the "renewal" line under the price before checking out.</p>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <h3>Create a free account and check out</h3>
+      </div>
+      <p>Click <span class="click">Add to Cart</span> for the domain you want, then click the cart icon at the top right.</p>
+      <p>On the checkout page you'll be asked to either sign in or create an account. Creating an account is free — just an email and a password. You'll also need to add a payment method (credit/debit card or PayPal).</p>
+
+      <p>Search results typically show the renewal price up front, with optional add-ons like WhoisGuard (privacy) and PremiumDNS. Click <span class="click">Add to Cart</span> on the domain you want.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">namecheap.com/domains/registration/results/</span>
+        </div>
+        <div class="shot-body">
+          <img src="images/02-namecheap-search-results.png" alt="Namecheap search results page. If your first choice is taken, the page shows 'REGISTERED IN 2003' and offers alternatives (.to, .org, .net) at different prices." loading="lazy">
+        </div>
+        <div class="shot-caption"><strong>Real screenshot</strong> — Search results. <code>yourbusiness.com</code> is registered, so Namecheap suggests alternatives (<code>.to</code>, <code>.org</code>, <code>.net</code>, etc). Pick one and add to cart.</div>
+      </div>
+
+      <p>Complete the payment. Once it goes through, Namecheap will email you a confirmation and your domain is officially yours.</p>
+    </div>
+
+    <!-- ================================================
+    STEP 2: FIND YOUR DOMAIN
+    ================================================ -->
+    <h2 id="s2">Step 2 — Find Your Domain in Namecheap</h2>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Log in and open your Domain List</h3>
+      </div>
+      <p>Go to <strong>namecheap.com</strong> and click <span class="click">Sign In</span> in the top right. Enter your email and password.</p>
+      <p>Once logged in, click your account name in the top right, then click <span class="click">Domain List</span> from the dropdown. You'll see a table of every domain you own.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">ap.namecheap.com/domains/list</span>
+        </div>
+        <div class="shot-body">
+          <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Namecheap domain list">
+            <rect width="700" height="200" fill="#fff"/>
+            <rect x="0" y="0" width="700" height="44" fill="#fff" stroke="#e2e8f0"/>
+            <text x="20" y="28" fill="#111" font-family="Arial, sans-serif" font-size="14" font-weight="700">Domain List</text>
+            <rect x="0" y="45" width="700" height="32" fill="#f1f5f9"/>
+            <text x="20" y="66" fill="#475569" font-family="Arial, sans-serif" font-size="11" font-weight="700">DOMAIN</text>
+            <text x="350" y="66" fill="#475569" font-family="Arial, sans-serif" font-size="11" font-weight="700">EXPIRES</text>
+            <text x="540" y="66" fill="#475569" font-family="Arial, sans-serif" font-size="11" font-weight="700">ACTIONS</text>
+            <rect x="0" y="77" width="700" height="46" fill="#fff"/>
+            <text x="20" y="106" fill="#111" font-family="Arial, sans-serif" font-size="14">yourbusiness.com</text>
+            <text x="350" y="106" fill="#111" font-family="Arial, sans-serif" font-size="13">2027-08-05</text>
+            <rect x="540" y="88" width="60" height="22" rx="4" fill="#fff" stroke="#0e1626"/>
+            <text x="558" y="103" fill="#0e1626" font-family="Arial, sans-serif" font-size="11" font-weight="600">Manage</text>
+            <rect x="610" y="88" width="60" height="22" rx="4" fill="#fff" stroke="#cbd5e1"/>
+            <text x="625" y="103" fill="#475569" font-family="Arial, sans-serif" font-size="11">Renew</text>
+            <text x="555" y="138" fill="#dc2626" font-family="Arial, sans-serif" font-size="11">↑ Click "Manage" next to your domain</text>
+          </svg>
+        </div>
+        <div class="shot-caption"><strong>Example UI</strong> — Domain List. Click the <em>Manage</em> button on the row for your new domain.</div>
+      </div>
+    </div>
+
+    <!-- ================================================
+    STEP 3: APEX A RECORDS
+    ================================================ -->
+    <h2 id="s3">Step 3 — Add Four A Records (for yourdomain.com)</h2>
+
+    <div class="plain-english">
+      <strong>💡 What's an "A record"? In plain English:</strong>
+      <p>An A record is one entry in the internet's phone book that says: "When someone types <em>yourbusiness.com</em>, send them to this server." We're adding four of them because GitHub Pages uses four servers for reliability — if one is down, the others handle your traffic.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Open Advanced DNS</h3>
+      </div>
+      <p>On the domain management page (where you clicked <em>Manage</em>), click the <span class="click">Advanced DNS</span> tab at the top.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">ap.www.namecheap.com</span>
+        </div>
+        <div class="shot-body">
+          <img src="images/05-namecheap-dashboard.png" alt="Namecheap dashboard after sign-in. The left sidebar has Dashboard, Expiring, Domain List, Hosting List, Private Email, SSL Certificates, Growth Tools, Apps, My Offers, and Profile. The main panel shows Recently Active domains with a MANAGE button next to each — clicking MANAGE opens the page with the Advanced DNS tab." loading="lazy">
+        </div>
+        <div class="shot-caption"><strong>Real screenshot</strong> — Namecheap dashboard after sign-in. Find your domain in the "Recently Active" list and click the <em>MANAGE</em> button — that opens the page where the Advanced DNS tab lives.</div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <h3>Delete any pre-existing A records (only A records — leave everything else)</h3>
+      </div>
+      <p>Namecheap sometimes adds default A records for new domains (they point to parking pages). Find them in the HOST RECORDS list — the <strong>Type</strong> column will say "A Record". Click the red trash 🗑️ icon next to each one.</p>
+      <div class="warn-box">
+        <strong>⚠️ Only delete A records. Don't touch CNAME, MX, NS, or TXT records.</strong>
+        <p>If you see CNAME, MX (mail), NS (nameservers), or TXT records, leave them alone — they belong to Namecheap's email/DNS setup.</p>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <h3>Add four new A records (one at a time)</h3>
+      </div>
+      <p>Click <span class="click">Add New Record</span> four times, creating one record per click with these values:</p>
+
+      <table class="dns-table">
+        <thead>
+          <tr><th>Type</th><th>Host</th><th>Value</th><th>TTL</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>A Record</td><td><code>@</code></td><td><code>185.199.108.153</code></td><td>Automatic</td></tr>
+          <tr><td>A Record</td><td><code>@</code></td><td><code>185.199.109.153</code></td><td>Automatic</td></tr>
+          <tr><td>A Record</td><td><code>@</code></td><td><code>185.199.110.153</code></td><td>Automatic</td></tr>
+          <tr><td>A Record</td><td><code>@</code></td><td><code>185.199.111.153</code></td><td>Automatic</td></tr>
+        </tbody>
+      </table>
+
+      <p>For each row: <strong>Type</strong> = "A Record", <strong>Host</strong> = the symbol <code>@</code> (one character, not a value), <strong>Value</strong> = one of the four IP addresses above, <strong>TTL</strong> = "Automatic". Click the green ✔ save icon at the right of each row before adding the next.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">ap.namecheap.com/.../advancedns</span>
+        </div>
+        <div class="shot-body">
+          <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four A records filled in">
+            <rect width="700" height="220" fill="#fff"/>
+            <rect x="20" y="20" width="660" height="180" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+            <text x="40" y="48" fill="#111" font-family="Arial, sans-serif" font-size="13" font-weight="700">HOST RECORDS</text>
+            <g font-family="Arial, sans-serif" font-size="12" fill="#111">
+              <rect x="40" y="60" width="600" height="24" fill="#fff"/>
+              <text x="50" y="77">A Record</text>
+              <text x="160" y="77">@</text>
+              <text x="220" y="77">185.199.108.153</text>
+              <text x="430" y="77">Automatic</text>
+              <text x="560" y="77" fill="#5db849">✔</text>
+              <rect x="40" y="84" width="600" height="24" fill="#f8fafc"/>
+              <text x="50" y="101">A Record</text>
+              <text x="160" y="101">@</text>
+              <text x="220" y="101">185.199.109.153</text>
+              <text x="430" y="101">Automatic</text>
+              <text x="560" y="101" fill="#5db849">✔</text>
+              <rect x="40" y="108" width="600" height="24" fill="#fff"/>
+              <text x="50" y="125">A Record</text>
+              <text x="160" y="125">@</text>
+              <text x="220" y="125">185.199.110.153</text>
+              <text x="430" y="125">Automatic</text>
+              <text x="560" y="125" fill="#5db849">✔</text>
+              <rect x="40" y="132" width="600" height="24" fill="#f8fafc"/>
+              <text x="50" y="149">A Record</text>
+              <text x="160" y="149">@</text>
+              <text x="220" y="149">185.199.111.153</text>
+              <text x="430" y="149">Automatic</text>
+              <text x="560" y="149" fill="#5db849">✔</text>
+            </g>
+            <text x="350" y="184" fill="#475569" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">↑ Four rows, all with Host = <code>@</code>, Type = A Record</text>
+          </svg>
+        </div>
+        <div class="shot-caption"><strong>Example UI</strong> — All four A records added. Each IP address points to one of GitHub's servers.</div>
+      </div>
+
+      <div class="ok-box">
+        <strong>✅ Why four IPs?</strong>
+        <p>GitHub Pages runs on four servers (108, 109, 110, 111). Adding all four means your site stays online even if one of them has a hiccup. They share the same content, so visitors see no difference.</p>
+      </div>
+    </div>
+
+    <!-- ================================================
+    STEP 4: WWW CNAME
+    ================================================ -->
+    <h2 id="s4">Step 4 — Add a CNAME Record (for www.yourdomain.com)</h2>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Click "Add New Record" one more time</h3>
+      </div>
+      <p>Still in the HOST RECORDS section, click <span class="click">Add New Record</span> one final time.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <h3>Fill in the CNAME record</h3>
+      </div>
+      <p>This step handles visitors who type <em>www.yourbusiness.com</em> (with the <code>www.</code> prefix):</p>
+
+      <table class="dns-table">
+        <thead><tr><th>Type</th><th>Host</th><th>Value</th><th>TTL</th></tr></thead>
+        <tbody>
+          <tr><td>CNAME Record</td><td><code>www</code></td><td><code>12807889163.github.io.</code></td><td>Automatic</td></tr>
+        </tbody>
+      </table>
+
+      <p>Type = "CNAME Record", Host = <code>www</code>, Value = <code>12807889163.github.io.</code> (note the trailing dot — it must be there), TTL = Automatic.</p>
+
+      <div class="warn-box">
+        <strong>⚠️ Spelled exactly right</strong>
+        <p>The Value field must be exactly <code>12807889163.github.io.</code> with a period at the end. If it's missing the period, the CNAME won't resolve. If any digit is wrong, the site won't load.</p>
+      </div>
+
+      <div class="ok-box">
+        <strong>✅ DNS records are set!</strong>
+        <p>All five records (4 A + 1 CNAME) are saved. DNS changes typically take <strong>10 to 30 minutes</strong> to fully propagate, but it can be as fast as 5 minutes or as slow as 48 hours. Don't worry — your site will appear eventually.</p>
+      </div>
+    </div>
+
+    <!-- ================================================
+    STEP 5: ASK FOR GITHUB ACCESS
+    ================================================ -->
+    <h2 id="s5">Step 5 — Tell Us You're Ready (we'll add you to GitHub)</h2>
+
+    <div class="intro-box">
+      <p><strong>Good news — the GitHub invite is now automated.</strong> As soon as you reply to your delivery email with the phrase "add me to github", "connect my domain", or anything similar, our system sends the GitHub collaborator invite within ~15 minutes (no waiting for John to be at his desk). The invite comes from <code>github.com</code>, not from <code>john@orangeagency.media</code>.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Find the email about your website delivery</h3>
+      </div>
+      <p>Look in your inbox for an email from Orange Agency with a subject line that starts with "<em>Your website is ready</em>" or "<em>Welcome to Orange Agency</em>". It will have your business name and a link to the live preview.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <h3>Hit Reply and tell us your domain</h3>
+      </div>
+      <p>Reply to that email with a message like:</p>
+      <div class="click-box">
+        <p><em>"Hi, I'd like to connect my domain to the site. My domain is <strong>yourbusiness.com</strong> and I've set up the DNS records. Please add me to the GitHub repo so I can finish the setup."</em></p>
+      </div>
+
+      <div class="warn-box">
+        <strong>⏰ Why reply first?</strong>
+        <p>GitHub doesn't let us just hand over the site — they require the original account owner to invite you as a collaborator. We can only send that invite after we know which email address to send it to. Our system auto-detects the request whether you say "add me to github", "invite me to the repo", "connect my domain", or "help me set up the domain". Once detected, the invite fires automatically.</p>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <h3>Create a free GitHub account (if you don't have one)</h3>
+      </div>
+      <p>If you don't already have a GitHub account, go to <strong>github.com/signup</strong> and create one — it's free.</p>
+      <p><strong>Use the same email address</strong> that you replied to us with. GitHub won't let you accept the invite otherwise.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">4</div>
+        <h3>Accept the GitHub invitation</h3>
+      </div>
+      <p>Within ~15 minutes of your reply, you'll get an email from <strong>GitHub</strong> with subject "<em>[GitHub] You've been invited to join 12807889163/localbiz-previews</em>". Open it and click <span class="click">Accept Invitation</span>.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">github.com/12807889163/localbiz-previews</span>
+        </div>
+        <div class="shot-body">
+          <img src="images/03-github-repo.png" alt="GitHub repo homepage for 12807889163/localbiz-previews showing the Code, Issues, Pull requests, Actions, Projects, Security, Insights tabs and a directory of all the customer sites." loading="lazy">
+        </div>
+        <div class="shot-caption"><strong>Real screenshot</strong> — Once you accept the invite, you'll land here. The "Settings" tab is at the top right.</div>
+      </div>
+    </div>
+
+    <!-- ================================================
+    STEP 6: CUSTOM DOMAIN IN GITHUB
+    ================================================ -->
+    <h2 id="s6">Step 6 — Add Your Custom Domain in GitHub Pages</h2>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Open the Pages settings</h3>
+      </div>
+      <p>In the left sidebar of the Settings page, scroll down to the section called <span class="click">Pages</span> and click it.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <h3>Enter your custom domain</h3>
+      </div>
+      <p>Under "Custom domain", type your domain name — for example, <strong>yourbusiness.com</strong>. Then click <span class="click">Save</span>.</p>
+
+      <div class="shot">
+        <div class="shot-header">
+          <span class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></span>
+          <span class="shot-url">docs.github.com/en/pages</span>
+        </div>
+        <div class="shot-body">
+          <img src="images/04-github-pages-docs.png" alt="GitHub Pages docs page showing the table of supported custom domain types (www subdomain, Custom subdomain, Apex domain) — this is the documentation that mirrors what the Settings → Pages UI shows." loading="lazy">
+        </div>
+        <div class="shot-caption"><strong>Real screenshot</strong> — GitHub Pages docs showing the supported custom domain types. The actual Settings → Pages UI has the same fields: a <em>Custom domain</em> input where you type your domain, and an <em>Enforce HTTPS</em> checkbox below it.</div>
+      </div>
+
+      <div class="warn-box">
+        <strong>⚠️ DNS check might show yellow at first — that's normal</strong>
+        <p>Right after you click Save, GitHub will probe your DNS to make sure the records are in place. If you just added them, the probe can fail with a yellow warning for the first 10–30 minutes. Wait, then refresh — it'll go green.</p>
+      </div>
+    </div>
+
+    <!-- ================================================
+    STEP 7: HTTPS
+    ================================================ -->
+    <h2 id="s7">Step 7 — Enable HTTPS (the Padlock)</h2>
+
+    <div class="plain-english">
+      <strong>💡 What's HTTPS? In plain English:</strong>
+      <p>HTTPS is what puts the little padlock 🔒 in your browser's address bar. Without it, browsers show a "Not Secure" warning next to your URL — which makes visitors nervous. Turning it on gets you a free SSL certificate from Let's Encrypt (a free certificate authority) and makes your site look professional.</p>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <h3>Tick the "Enforce HTTPS" checkbox</h3>
+      </div>
+      <p>On the same GitHub Pages settings page, scroll down and tick the box that says <strong>"Enforce HTTPS"</strong>.</p>
+      <p>GitHub will automatically request a free SSL certificate for your domain. This can take anywhere from <strong>5 minutes to 24 hours</strong>, but it's almost always under 30 minutes.</p>
+
+      <div class="ok-box">
+        <strong>✅ You're all done!</strong>
+        <p>Once HTTPS is active, your website is live at <strong>https://yourbusiness.com</strong>. The padlock will show in visitors' browsers, and the site will work on every device. Tell your customers, share it on Google Business Profile, and you're in business.</p>
+      </div>
+    </div>
+
+    <!-- ================================================
+    TROUBLESHOOTING
+    ================================================ -->
+    <h2 id="s8">Troubleshooting — "It Doesn't Work Yet"</h2>
+
+    <p style="margin-bottom: 16px;">Most issues are DNS propagation (just wait 30 more minutes). Here's a checklist of other things to verify:</p>
+
+    <div class="ts-item">
+      <h4>🔴 "GitHub says DNS check failed"</h4>
+      <p>Wait 10–30 minutes and check again. If it still fails after an hour, open your Namecheap Advanced DNS page and compare your A records to <code>185.199.108.153</code>, <code>185.199.109.153</code>, <code>185.199.110.153</code>, <code>185.199.111.153</code> exactly — no typos.</p>
+    </div>
+
+    <div class="ts-item">
+      <h4>🔴 "I see a GitHub 404 page"</h4>
+      <p>Usually means you saved the custom domain in GitHub before the DNS fully propagated. Go to Settings → Pages, delete the custom domain, click Save, wait 5 minutes, then re-enter it and save again.</p>
+    </div>
+
+    <div class="ts-item">
+      <h4>🔴 "Site loads but shows 'Not Secure'"</h4>
+      <p>Check the Enforce HTTPS box in GitHub Pages settings. If it's already on, give it up to 24 hours — the SSL certificate can take time to provision on first setup.</p>
+    </div>
+
+    <div class="ts-item">
+      <h4>🔴 "www.yourbusiness.com works but yourbusiness.com doesn't"</h4>
+      <p>The four A records aren't all there. Open Namecheap → Advanced DNS and confirm you have four rows with Type "A Record", Host "@", and Values ending in .108.153, .109.153, .110.153, and .111.153.</p>
+    </div>
+
+    <div class="ts-item">
+      <h4>🔴 "I never got the GitHub invite email"</h4>
+      <p>Check your spam folder. If it's not there after 30 minutes, reply to your delivery email again — sometimes the invite bounces silently.</p>
+    </div>
+
+    <div class="ts-item">
+      <h4>🔴 "I've waited 48 hours and nothing works"</h4>
+      <p>Run this in your terminal (Mac/Linux/WSL) to check what DNS thinks your domain points to:</p>
+      <div class="click-box"><p><code>dig yourbusiness.com +short A</code></p></div>
+      <p>You should see four IP addresses: <code>185.199.108.153</code>, <code>185.199.109.153</code>, <code>185.199.110.153</code>, <code>185.199.111.153</code>. If you see anything else (like Namecheap parking IPs or missing values), the DNS records are wrong. Reply to your delivery email with the dig output and we'll fix it for you — no extra charge.</p>
+    </div>
+
+    <div class="ts-item">
+      <h4>🔴 "I bought the domain somewhere else (GoDaddy, Cloudflare, Google Domains)"</h4>
+      <p>The four A records + one CNAME work everywhere. Just open your registrar's DNS settings page instead of Namecheap's. The exact button names vary, but the values are the same.</p>
+    </div>
+
+    <div class="contact-box">
+      <h3>Need a hand?</h3>
+      <p>Reply to your delivery email and we'll help you through it — free of charge.</p>
+      <p style="margin-top: 10px;">Or email us directly:</p>
+      <a href="mailto:john@orangeagency.media" class="email-link">john@orangeagency.media</a>
+      <p style="margin-top: 12px;">— John, Orange Agency</p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p>© Orange Agency — <a href="https://orangeagency.media">orangeagency.media</a></p>
+  </div>
+
+</div>
+</body>
+</html>
